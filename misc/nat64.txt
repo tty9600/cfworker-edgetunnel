@@ -1,0 +1,10 @@
+NAT64 Prefix,Provider,Country / City,
+2602:fc59:b0:64::,ZTVI,United States / Fremont
+2602:fc59:11:64::,ZTVI,United States / Howard
+2602:fc59:20:64::,ZTVI,United States / Albuquerque
+2a02:898:146:64::,IPng,Netherlands / Amsterdam
+2001:67c:2b0:db32::,Trex,Finland / Helsinki
+2a01:4f9:c010:3f02:64::,Kasper Dupont,Finland / Helsinki
+2a00:1098:2b::1:,Kasper Dupont,Netherlands / Amsterdam
+2a00:1098:2c::5:,Kasper Dupont,United Kingdom / Cambridge
+2001:67c:2960:6464::,level66,Germany / Berlin
